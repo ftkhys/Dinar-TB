@@ -173,4 +173,4 @@ Repository ini menyimpan source code dan dokumentasi Dinar-TB. Perubahan aplikas
 
 ---
 
-**Dinar-TB** — Sistem pendukung pemantauan pengobatan TBC di Puskesmas Jatinegara.
+**Dinar-TB** — Sistem pendukung pemantauan pengobatan TBC.
