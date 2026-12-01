@@ -2,7 +2,7 @@
 
 **Digital Intervention for Adherence Reminder – Tuberculosis**
 
-Dinar-TB adalah aplikasi pendukung pemantauan pengobatan pasien Tuberkulosis (TBC) di Poli TBC Puskesmas Jatinegara. Sistem ini dirancang untuk membantu petugas memantau kepatuhan pengobatan, mengelola jadwal kontrol, serta mendukung pengingat minum obat bagi pasien.
+Dinar-TB adalah aplikasi pendukung pemantauan pengobatan pasien Tuberkulosis (TBC). Sistem ini dirancang untuk membantu petugas memantau kepatuhan pengobatan, mengelola jadwal kontrol, serta mendukung pengingat minum obat bagi pasien.
 
 ## Komponen Sistem
 
